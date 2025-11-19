@@ -1,0 +1,1 @@
+select * from `dbt_tutorial_dev`.`gold`.`source_gold_items`

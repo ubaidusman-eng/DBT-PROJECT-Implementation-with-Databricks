@@ -1,0 +1,1 @@
+select * from `dbt-tutorial_prod`.`source`.`fact_sales`

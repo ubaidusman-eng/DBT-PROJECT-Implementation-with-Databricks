@@ -1,0 +1,32 @@
+[0m23:24:49.740453 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C75D750A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C75E74BA40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C75E74A3C0>]}
+
+
+============================== 23:24:49.745755 | 985a19ac-7b97-45b2-acb7-e5efc7e88e1a ==============================
+[0m23:24:49.745755 [info ] [MainThread]: Running with dbt=1.10.15
+[0m23:24:49.746871 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'write_json': 'True', 'log_format': 'default', 'use_colors': 'True', 'no_print': 'None', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'c:\\Users\\spectre\\Desktop\\Project\\Project\\dbt_internal_packages\\dbt-adapters\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\spectre\\.dbt', 'invocation_command': 'dbt ', 'printer_width': '80', 'target_path': 'None'}
+[0m23:24:49.974875 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '985a19ac-7b97-45b2-acb7-e5efc7e88e1a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C75E3928A0>]}
+[0m23:24:50.002336 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028110249970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028110834140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281107D43B0>]}
+
+
+============================== 23:24:50.009475 | 8356dec7-1772-49b7-828b-d1dab16a3cde ==============================
+[0m23:24:50.009475 [info ] [MainThread]: Running with dbt=1.10.15
+[0m23:24:50.009475 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\spectre\\.dbt', 'cache_selected_only': 'False', 'no_print': 'None', 'invocation_command': 'dbt ', 'target_path': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'c:\\Users\\spectre\\Desktop\\Project\\Project\\dbt_internal_packages\\dbt-adapters\\logs', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m23:24:50.014586 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m23:24:50.016584 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m23:24:50.019009 [debug] [MainThread]: Command `cli deps` succeeded at 23:24:50.019009 after 0.48 seconds
+[0m23:24:50.019515 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C75DBDF950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C75DBDF650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C75E46B800>]}
+[0m23:24:50.020589 [debug] [MainThread]: Flushing usage events
+[0m23:24:50.223856 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8356dec7-1772-49b7-828b-d1dab16a3cde', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002810DC89DC0>]}
+[0m23:24:50.254915 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m23:24:50.256920 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m23:24:50.258429 [debug] [MainThread]: Command `cli deps` succeeded at 23:24:50.258429 after 0.45 seconds
+[0m23:24:50.259613 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002810DA79700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028111F6DAC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281106C7EC0>]}
+[0m23:24:50.260118 [debug] [MainThread]: Flushing usage events
+[0m23:24:51.531184 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A23C5D6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A239B4380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028A23BC9610>]}
+
+
+============================== 23:24:51.537763 | 5c61b103-a05b-4024-baba-9cbbe16b1c83 ==============================
+[0m23:24:51.537763 [info ] [MainThread]: Running with dbt=1.10.15
+[0m23:24:51.537763 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'log_format': 'default', 'no_print': 'None', 'write_json': 'True', 'invocation_command': 'dbt ', 'warn_error': 'None', 'log_path': 'c:\\Users\\spectre\\Desktop\\Project\\Project\\dbt_internal_packages\\dbt-adapters\\logs', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\spectre\\.dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m23:24:51.607071 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:24:51.687483 [debug] [MainThread]: An error was encountered while trying to flush usage events

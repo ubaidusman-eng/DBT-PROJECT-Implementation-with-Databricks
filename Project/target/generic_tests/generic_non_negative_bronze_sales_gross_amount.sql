@@ -1,0 +1,1 @@
+{{ test_generic_non_negative(column_name="gross_amount", model=get_where_subquery(ref('bronze_sales'))) }}
